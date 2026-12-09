@@ -1,9 +1,18 @@
+# Example configuration for ns8-module-generator.
+# `dockerComposePath` is a local file, or a URL when `isRemoteDockerCompose`
+# is true (GitHub blob URLs are converted to raw automatically).
 dockerComposePath: "./tests/compose.yaml"
 isRemoteDockerCompose: false
+
+# The module/application name: it replaces "kickstart" everywhere.
 appName: "my-ns8-module"
+
+# Where the generated module repository is written.
 outputDir: "./output"
-appGitInit: true
+
+# Initialize a Git repository and push it to GitHub.
+appGitInit: false
 githubOrganizationName: ""
 githubUsername: "your-github-username"
 githubToken: "your-github-token"
-gitAuthMethod: "token"
+gitAuthMethod: "token"   # token or ssh
